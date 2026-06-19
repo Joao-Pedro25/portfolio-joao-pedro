@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - João Pedro</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+        <nav id="menu">
+            <ul>
+                <li><a href="#sobre"> Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <button id="btn-tema" onclick="alternarTema()"> Tema Escuro</button>
+
+        </nav>
+
+        <section id="sobre">
+            <h1>Sobre Mim</h1>
+            <p>Me chamo <strong>João Pedro</strong>, tenho 21 anos e atualmente estou cursando Engenharia de Software</p>
+            <p>Resido em Itapoá-SC e tenho interesse em vagas de Analista de dados, Dev Back-End</p>
+            <p>Tenho interesse em aprender Java como linguagem principal</p>
+
+            <h2>Hobbie</h2>
+            <ul>
+                <li>Gosto de Correr</li>
+                <li>Tenho amplo interesse na área de jogos não para desenvolver mas sim para desfrutar</li>
+            </ul>
+        </section>    
+
+        <section id="formacao">
+            <h1>Formação</h1>
+            
+            <h2>Educação</h2>
+            <ul>
+                <li>
+                    <strong>Engenharia de Software</strong> - Uninter <br>
+                    Cursando - Previsão de conclusão 2029
+                </li>
+                <li>
+                    <strong>Ensino Médio</strong> - EEB Nereu Ramos <br>
+                    Concluido em 2023
+                </li>
+            </ul>
+
+            <h2>Idiomas</h2>
+            <ul>
+                <li>Portguês - Nativo</li>
+                <li>Inglês - Avançado/Fluente</li>
+            </ul>
+        </section>    
+        
+        <section id="portfolio">
+            <h1>Portfólio</h1>
+
+            <p>Aqui estão alguns trabalhos que já desenvolvi:</p> 
+
+            <div class="projeto">
+                <h2>Site de Teste da Faculdade</h2>
+                <a href="https://github.com/Joao-Pedro25/Site-Atividade-Pr-tica-Facul" target="_blank">Ver Projeto</a>     
+            </div>
+            
+            <div class="projeto">
+                <h2>Trabalho Matéria de Aplicação Web e Móveis</h2>
+                <a href="Colocar link deste trabalho quando subido pro github" target="_blank">Ver Projeto</a>     
+            </div>
+        </section>    
+        
+        <section id="contato">
+            <h1>Contato</h1>
+
+            <p>Entre em contato comigo pelo formulário abaixo:</p>
+
+            <div id="formulario">
+                <div>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" placeholder="Seu Nome Completo"
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="seu@email.com"
+                </div>
+                <div>
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" placeholder="Escreva Sua Mensagem..."  rows="5"></textarea>
+                </div>
+
+                 <button onclick="enviarFormulario()">Enviar Mensagem</button>
+
+                <p id="mensagem-sucesso" style="display: none; color: green;">
+                    Mensagem enviada!!
+                 </p>
+            </div>
+        </section>    
+        
+        <script src="script.js"></script>
+
+</body>
+</html>
