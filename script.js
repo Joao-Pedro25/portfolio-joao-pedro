@@ -1,3 +1,5 @@
+
+//função que é chamada quando clicar no botão de "enviar mensagem"
 function enviarFormulario() {
     let nome = document.getElementById("nome").value;
     let email = document.getElementById("email").value;
@@ -8,13 +10,16 @@ function enviarFormulario() {
         return;
     }
 
+    //validação de campos vazios
     let emailValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/ .test(email);
+    
+    // valida o formato do email
     if (!emailValido) {
         alert("Insira um email válido!!");
         return;
     }
 
-
+    //limpa os campos após a mensagem ser enviada
     document.getElementById("nome").value = "";
     document.getElementById("email").value = "";
     document.getElementById("mensagem").value = "";
@@ -23,6 +28,8 @@ function enviarFormulario() {
 
 }
 
+
+//Função pra alterna o tema para claro e escuro
 function alternarTema(){
         document.body.classList.toggle("dark");
      

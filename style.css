@@ -1,17 +1,21 @@
+
+/* ESTILOS GERAIS*/
 * {
     margin:0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* corpo da pagina*/
 body {
     font-family: Arial, sans-serif;
     color: #333;
 }
 
+/* menu de navegação*/
 nav {
     background-color: #2c3e50;
-    position: center;
+    position: fixed;
     top: 0;
     z-index: 100;
 }
@@ -30,6 +34,8 @@ nav ul li a {
     font-size: 16px;
 }
 
+
+/*seções da pagina*/
 nav ul li a:hover {
     color: #f39c12;
 }
@@ -39,23 +45,29 @@ section {
     padding: 200px 480px 50px;
 }
 
+
+/*cores de fundo seçoes*/
 #sobre {background-color: #ecf0f1;}
 #formacao {background-color: #dfe5e9;}
 #portfolio {background-color: #ecf0f1;}
 #contato {background-color: #dfe5e9;}
 
+
+/*titulo das seçoes*/
 section h1 {
     font-size: 2rem;
     margin-bottom: 20px;
     color: 2c3e50;
 }
 
+/*paragrafos*/
 section p {
     margin-bottom: 15px;
     line-height: 1.7;
     max-width: 700px;
 }
 
+/*--subtitulos--*/
 section h2 {
     font-size: 1.3rem;
     color: #2c3e50;
@@ -66,7 +78,7 @@ section h2 {
 }
 
 
-
+/*LISTAS*/
 section ul {
     margin-left: 25px;
     margin-bottom: 20px;
@@ -80,7 +92,7 @@ section ul li {
 }
 
 
-
+/* cartoes de projeto area de portfolio*/
 .projeto {
     background-color: white;
     border-radius: 8px;
@@ -97,7 +109,7 @@ section ul li {
 }
 
 
-
+/*formulario contato*/
 
 #formulario div {
     margin-bottom: 15px;
@@ -120,6 +132,8 @@ section ul li {
     border-radius: 6px;
     font-size: 15px;
 }
+
+/* botoes */
 button {
     background-color: #2c3e50;
     color: white;
@@ -137,6 +151,7 @@ button:hover {
     background-color: #f39c12;
 }
 
+/* bota de temas claro/escuro*/
 #btn-tema {
     background-color: transparent;
     border: 1px solid white;
@@ -158,7 +173,7 @@ button:hover {
 }
 
 
-
+/*tema escuro*/
 body.dark {
     background-color: #1a1a2e;
     color: #eee;
@@ -170,7 +185,7 @@ body.dark nav {
     background-color: #16213e;
 }
 
-
+/*cores de fundo da seções no tema escuro*/
 body.dark #sobre    { background-color: #1a1a2e; }
 
 body.dark #formacao { background-color: #16213e; }
